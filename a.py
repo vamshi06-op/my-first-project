@@ -6,6 +6,6 @@ Created on Fri Jan  1 10:11:33 2027
 @author: vamshiodela
 """
 
-a=30
-b=20
+a=int(input("enter a:"))
+b=int(input("b:"))
 print(a*b)
